@@ -4,7 +4,7 @@
  * Course:      AP Computer Science A, Period 5
  * Instructor:  Mr. Virak
  * Assignment:  BirthdayCountdown (Extra Credit)
- * Due Date:
+ * Due Date:    12/2/26
  *
  * Description: Reads a birthday month and day, then reports how long until the next
  *              birthday in months and days, plus the total number of days to go.
