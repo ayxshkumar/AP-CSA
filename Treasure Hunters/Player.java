@@ -1,3 +1,15 @@
+/*
+ * Name:          Ayush Kumar
+ * Partner:       Matthew Yang
+ * Course:        AP Computer Science A
+ * Instructor:    Mr. Virak
+ * Assignment:    Unit 2 Mid-Unit Project - Choose Your Own Adventure
+ * Due Date:      12/07/2026
+ * Description:   "The Pirate Token Hunt" - a text adventure based off the video game Fortnite. 
+ *                The player drops onto a pirate island hunting for the rare Pirate Token.
+ *                Choices about the treasure map, the route, and the vault (plus a
+ *                random storm) lead to one of four endings.
+ */
 public class Player
 {
     public String name;
@@ -6,7 +18,7 @@ public class Player
     // null until the player picks something up
     private String item;
 
-    // constructer sets name, starts health at 100, gold at 10, item at null
+    // constructor sets name, starts health at 100, gold at 10, item at null
     public Player(String name)
     {
         this.name = name;
@@ -17,7 +29,7 @@ public class Player
 
     // accessors
 
-    public String getName()
+    private String getName()
     {
         return name;
     }

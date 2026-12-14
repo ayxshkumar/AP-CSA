@@ -5,7 +5,7 @@
  * Instructor:    Mr. Virak
  * Assignment:    Unit 2 Mid-Unit Project - Choose Your Own Adventure
  * Due Date:      12/07/2026
- * Description:   "The Pirate Token Hunt" - a text adventure based off the video game Fortnite. 
+ * Description:   "The Pirate Token Hunt" - a text adventure based on the video game Fortnite. 
  *                The player drops onto a pirate island hunting for the rare Pirate Token.
  *                Choices about the treasure map, the route, and the vault (plus a
  *                random storm) lead to one of four endings.
