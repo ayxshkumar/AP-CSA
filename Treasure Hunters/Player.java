@@ -12,7 +12,7 @@
  */
 public class Player
 {
-    public String name;
+    private String name;
     private int health;
     private int gold;
     // null until the player picks something up
@@ -29,7 +29,7 @@ public class Player
 
     // accessors
 
-    private String getName()
+    public String getName()
     {
         return name;
     }
