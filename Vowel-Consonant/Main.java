@@ -15,7 +15,7 @@ public class Main
 {
     public static void main(String[] args)
     {
-        // shows when the program was run
+        // run time (2.06a) shows when the program was run
         DateTimeFormatter stamp = DateTimeFormatter.ofPattern("MM/dd/yyyy hh:mm a");
         System.out.println("Run: " + LocalDateTime.now().format(stamp));
 
