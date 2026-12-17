@@ -3,7 +3,7 @@
  * Partner:       None
  * Course:        AP Computer Science A
  * Instructor:    Mr. Virak
- * Assignment:    AgeName — do-while Input Validation
+ * Assignment:    AgeName
  * Due Date:      12/11/26
  */
 
