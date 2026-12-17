@@ -14,7 +14,7 @@ import java.util.Scanner;
 
 public class AgeName {
     public static void main(String[] args) {
-        // run stamp shows when the program was run
+        // run stamp (2.06a) shows when the program was run
         DateTimeFormatter stamp = DateTimeFormatter.ofPattern("MM/dd/yyyy hh:mm a");
         System.out.println("Run: " + LocalDateTime.now().format(stamp));
 
